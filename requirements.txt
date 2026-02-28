@@ -1,0 +1,3 @@
+python-dotenv
+imaplib2
+email-validator
